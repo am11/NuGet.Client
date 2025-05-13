@@ -187,7 +187,6 @@ namespace NuGet.Commands
         public void ApplyStandardProperties(RestoreRequest request)
         {
             if (request.ProjectStyle == ProjectStyle.PackageReference
-                || request.ProjectStyle == ProjectStyle.DotnetToolReference
                 || request.ProjectStyle == ProjectStyle.Standalone)
             {
                 request.LockFilePath = Path.Combine(request.RestoreOutputPath, LockFileFormat.AssetsFileName);
